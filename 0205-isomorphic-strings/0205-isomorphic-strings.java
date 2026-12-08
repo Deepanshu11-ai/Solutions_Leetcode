@@ -15,12 +15,12 @@ class Solution {
             char a = s.charAt(i);
             char b = t.charAt(i);
 
-            // Check mapping from s to t
+    
             if (map1.containsKey(a) && map1.get(a) != b) {
                 return false;
             }
 
-            // Check mapping from t to s
+           
             if (map2.containsKey(b) && map2.get(b) != a) {
                 return false;
             }
